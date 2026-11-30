@@ -1,6 +1,6 @@
 {
-  "Version": "2.0.3",
-  "Message": "Sidebar : bas toujours visible (logo, horloge, état SQL).",
-  "DownloadUrl": "https://github.com/Frakass42/ReserveVision-Updates/releases/download/v2.0.3/ReserveVision_Setup.exe",
-  "ReleaseDate": "2026-11-29"
+  "Version": "2.0.4",
+  "Message": "Sidebar centrée, codes-barres inventaire espacés, numéros alvéoles centrés.",
+  "DownloadUrl": "https://github.com/Frakass42/ReserveVision-Updates/releases/download/v2.0.4/ReserveVision_Setup.exe",
+  "ReleaseDate": "2026-11-30"
 }
