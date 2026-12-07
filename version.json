@@ -1,6 +1,6 @@
 {
-  "Version": "3.0.0",
-  "Message": "Mise à jour ReserveVision.",
-  "DownloadUrl": "https://github.com/Frakass42/ReserveVision-Updates/releases/download/v3.0.0/ReserveVision_Setup.exe",
-  "ReleaseDate": "2026-12-01"
+  "Version": "3.0.1",
+  "Message": "Allée L visible en recherche/DLUO/avertissements, masquée ailleurs. Bip sur mélange picking. Allée P masquée en picking.",
+  "DownloadUrl": "https://github.com/Frakass42/ReserveVision-Updates/releases/download/v3.0.1/ReserveVision_Setup.exe",
+  "ReleaseDate": "2026-12-07"
 }
