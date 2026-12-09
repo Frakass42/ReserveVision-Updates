@@ -1,6 +1,6 @@
 {
-  "Version": "3.0.1",
-  "Message": "Allée L visible en recherche/DLUO/avertissements, masquée ailleurs. Bip sur mélange picking. Allée P masquée en picking.",
-  "DownloadUrl": "https://github.com/Frakass42/ReserveVision-Updates/releases/download/v3.0.1/ReserveVision_Setup.exe",
-  "ReleaseDate": "2026-12-07"
+  "Version": "3.0.2",
+  "Message": "Qté quai filtrée sur DLUO plus courte. Extraction doublons par contenant. Allée L/P masquées.",
+  "DownloadUrl": "https://github.com/Frakass42/ReserveVision-Updates/releases/download/v3.0.2/ReserveVision_Setup.exe",
+  "ReleaseDate": "2026-12-09"
 }
