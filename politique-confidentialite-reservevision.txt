@@ -1,0 +1,4 @@
+ReserveVision est un logiciel interne de gestion d'entrepôt.
+Il ne collecte, ne stocke et ne transmet aucune donnée personnelle.
+Les données affichées proviennent exclusivement de la base SQL interne de l'entreprise.
+Aucune information n'est partagée avec des tiers.
